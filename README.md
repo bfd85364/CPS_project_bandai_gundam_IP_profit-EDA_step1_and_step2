@@ -1,0 +1,1 @@
+# CPS_project_bandai_gundam_IP_profit-EDA_step1-2-
